@@ -1,5 +1,3 @@
-# Roadmap 
-
 ## v0.1.0 - 
 * **ORM Adapter:** Be able to plug any available Crystal ORM think Crecto/Jennifer, this will require to create an agnostic ORM Adapter that can load specific settings and modules. 
 

@@ -6,9 +6,11 @@
 * **Generators** Generators are a great way to keep developers productive and it saves us from tedious repetitive tasks. 
 - Generators should be flexible enough to let you customize scaffolding.
 
-* **Validator** 
+* **Validators** 
 
 * **WebSockets** 
 
 * **i18n Support** 
+
+* **Caching Support**
 

@@ -3,6 +3,7 @@ Current steps:
 1. Increase the version number in Amber to the new target version number. Make sure this includes the `src/amber/version.cr` file, the CLI command `amber -v` provides this version.
 2. Make a new branch, named the version that is being deployed.
 3. Make a new "Release" tag, using the same version number. Update the release notes with any changes that may affect users.
+4. Before merging in any new PRs, make a PR to merge the latest updates from master into the `stable` branch for the Linux users
 
 
 To update Homebrew: 
